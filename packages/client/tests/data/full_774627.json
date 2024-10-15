@@ -22,7 +22,6 @@
   "blocks": [
     {
       "header": {
-        "hash": "0000000000000000000515e202c8ae73c8155fc472422d7593af87aa74f2cf3d",
         "version": 680919040,
         "time": 1675283913,
         "bits": 386344736,
@@ -46,9 +45,8 @@
                     "pk_script": "0x",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000000000000000000000000000000000000000000000000",
                   "block_height": 0,
-                  "block_time": 0,
+                  "median_time_past": 0,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -85,9 +83,8 @@
                     "pk_script": "0x51208639eaab74c917a6385fd2932e2085dca8401c28b6bd506146ad4e552e229013",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000004b3f36089faf3731a6ef6637ae5b05d6d3f3413e8e438",
                   "block_height": 774466,
-                  "block_time": 1675177291,
+                  "median_time_past": 1675175180,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -121,9 +118,8 @@
                     "pk_script": "0x76a914dc612be04fa4ca8481677d47549cbcb099b0e66b88ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001122b494c71b9525d9c13a683bbedecb3be9056c30433",
                   "block_height": 774626,
-                  "block_time": 1675283660,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -153,9 +149,8 @@
                     "pk_script": "0x76a914c95cbacc416f757c65c942f9b6b8a20038b9b12988ac",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000560268dbd186dbecdd347e6dad829c10c0fd3cffb2b1a",
                   "block_height": 774627,
-                  "block_time": 1675283776,
+                  "median_time_past": 1675281795,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -200,9 +195,8 @@
                     "pk_script": "0x0014f60834ef165253c571b11ce9fa74e46692fc5ec1",
                     "cached": false
                   },
-                  "block_hash": "000000000000000000050ead4332592f56b3a51cb8d7f07775d4007cb9072cf7",
                   "block_height": 774614,
-                  "block_time": 1675277206,
+                  "median_time_past": 1675275193,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -240,9 +234,8 @@
                     "pk_script": "0x0014f60834ef165253c571b11ce9fa74e46692fc5ec1",
                     "cached": false
                   },
-                  "block_hash": "000000000000000000050ead4332592f56b3a51cb8d7f07775d4007cb9072cf7",
                   "block_height": 774614,
-                  "block_time": 1675277206,
+                  "median_time_past": 1675275193,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -300,9 +293,8 @@
                     "pk_script": "0x76a914cebb2851a9c7cfe2582c12ecaf7f3ff4383d1dc088ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001122b494c71b9525d9c13a683bbedecb3be9056c30433",
                   "block_height": 774626,
-                  "block_time": 1675283660,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -318,9 +310,8 @@
                     "pk_script": "0x76a914cebb2851a9c7cfe2582c12ecaf7f3ff4383d1dc088ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001122b494c71b9525d9c13a683bbedecb3be9056c30433",
                   "block_height": 774626,
-                  "block_time": 1675283660,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -360,9 +351,8 @@
                     "pk_script": "0x0014f60834ef165253c571b11ce9fa74e46692fc5ec1",
                     "cached": false
                   },
-                  "block_hash": "000000000000000000050ead4332592f56b3a51cb8d7f07775d4007cb9072cf7",
                   "block_height": 774614,
-                  "block_time": 1675277206,
+                  "median_time_past": 1675275193,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -440,9 +430,8 @@
                     "pk_script": "0x0014cff8a60a70196a5150b9d170514e602b58a16372",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001122b494c71b9525d9c13a683bbedecb3be9056c30433",
                   "block_height": 774626,
-                  "block_time": 1675283660,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -475,9 +464,8 @@
                     "pk_script": "0x76a9146deeef89917cf00d4f122340d19ad9a2b08499cc88ac",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000327bb7a4fe6a220a24057c4c6ad6db37eb962705472f2",
                   "block_height": 774589,
-                  "block_time": 1675263949,
+                  "median_time_past": 1675258400,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -512,9 +500,8 @@
                     "pk_script": "0x00144eb8f43aec5fd28b278373a137010379a92f1cf8",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001122b494c71b9525d9c13a683bbedecb3be9056c30433",
                   "block_height": 774626,
-                  "block_time": 1675283660,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -547,9 +534,8 @@
                     "pk_script": "0x00144537d200bd8b053104b112669a0f62ca8b3ff1f6",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000006cca9893950075b2e6b9e3b6130b44a041e70af45a08a",
                   "block_height": 774416,
-                  "block_time": 1675139181,
+                  "median_time_past": 1675135096,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -587,9 +573,8 @@
                     "pk_script": "0x0014d6301bf57a509d2c843b9f864c9f018fb211295f",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000560268dbd186dbecdd347e6dad829c10c0fd3cffb2b1a",
                   "block_height": 774627,
-                  "block_time": 1675283776,
+                  "median_time_past": 1675281795,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -622,9 +607,8 @@
                     "pk_script": "0x0020c5152d92132a70a8f8aae8357df85848c32e745bd31bc5ebb5f179906b9ac1bc",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000006d17aad8f69745d3f3adc620e69b7bf82c9a3a6f65830",
                   "block_height": 774567,
-                  "block_time": 1675246644,
+                  "median_time_past": 1675244015,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -664,9 +648,8 @@
                     "pk_script": "0x00143f70e45ce59b31cf58298ad98bbcbdfe03892bc6",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000178ea0893f29a892c80c65619ebeda0d1ba777e9ac635",
                   "block_height": 774584,
-                  "block_time": 1675258400,
+                  "median_time_past": 1675253894,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -699,9 +682,8 @@
                     "pk_script": "0x76a9145c27c86183e75ad618124eb04306e7e9494d20ae88ac",
                     "cached": false
                   },
-                  "block_hash": "000000000000000000033a23d59424945ed26d48a140c42cf655d96bbef7436d",
                   "block_height": 773463,
-                  "block_time": 1674615224,
+                  "median_time_past": 1674610991,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -736,9 +718,8 @@
                     "pk_script": "0xa9149bd16ffb8ef93e28474fc66654fcef0bde5d79f787",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000560268dbd186dbecdd347e6dad829c10c0fd3cffb2b1a",
                   "block_height": 774627,
-                  "block_time": 1675283776,
+                  "median_time_past": 1675281795,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -754,9 +735,8 @@
                     "pk_script": "0x002018d1769af88a3d5f50ff56368d74a561f731089a4a28a0467b1ff038c58d1d6d",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000002b145ee1961cb0247014fdb038ebe7b278184830331a4",
                   "block_height": 774625,
-                  "block_time": 1675282912,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -796,9 +776,8 @@
                     "pk_script": "0x00146c8d2884aa08c500de9b2a7e1d92daeb59ad3d81",
                     "cached": false
                   },
-                  "block_hash": "000000000000000000008a64a5cef37f08736dfdb329639c021df3fc71a08fef",
                   "block_height": 774502,
-                  "block_time": 1675202296,
+                  "median_time_past": 1675199325,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -836,9 +815,8 @@
                     "pk_script": "0xa91435644449747493668156e8a56357c16900c5079287",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000560268dbd186dbecdd347e6dad829c10c0fd3cffb2b1a",
                   "block_height": 774627,
-                  "block_time": 1675283776,
+                  "median_time_past": 1675281795,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -871,9 +849,8 @@
                     "pk_script": "0x0014229b52b889486728e6a3415fd43e3c61c4a66710",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000000891e7b4a90c83763f929ad1f31b7bd90e15b0d60e6f9",
                   "block_height": 774582,
-                  "block_time": 1675255206,
+                  "median_time_past": 1675252802,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -911,9 +888,8 @@
                     "pk_script": "0x0014cf6f0406a9574e60775f268e496bf82ee92c90af",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000000891e7b4a90c83763f929ad1f31b7bd90e15b0d60e6f9",
                   "block_height": 774582,
-                  "block_time": 1675255206,
+                  "median_time_past": 1675252802,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -951,9 +927,8 @@
                     "pk_script": "0x00143e637d8f6e1a0e8dc5bdd8bf1c578b50518fbbc6",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000002c60e59b510e893a79d65c3a6260daa3eca8188af812b",
                   "block_height": 774620,
-                  "block_time": 1675280604,
+                  "median_time_past": 1675278811,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -986,9 +961,8 @@
                     "pk_script": "0x001467951b4f1e9b1ede839eb02a210a61f0e7464d34",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000004cf24fcf57ee7805f35d2601b5054b7a812c8c55ac3b3",
                   "block_height": 774565,
-                  "block_time": 1675245989,
+                  "median_time_past": 1675243064,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1026,9 +1000,8 @@
                     "pk_script": "0x001462fd0fd7d98bb8cea1d0696cc016a89316c31719",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000002c60e59b510e893a79d65c3a6260daa3eca8188af812b",
                   "block_height": 774620,
-                  "block_time": 1675280604,
+                  "median_time_past": 1675278811,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1061,9 +1034,8 @@
                     "pk_script": "0xa914aad3eaa626d021874aea2b733666dd543dd5d0a087",
                     "cached": false
                   },
-                  "block_hash": "000000000000000000034bf963a50d30404fdf7b4b6344c03d8946d330d7ade5",
                   "block_height": 773945,
-                  "block_time": 1674872102,
+                  "median_time_past": 1674869893,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1101,9 +1073,8 @@
                     "pk_script": "0x76a914d6bd6479bf18309babd38081b4c906511969797e88ac",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000560268dbd186dbecdd347e6dad829c10c0fd3cffb2b1a",
                   "block_height": 774627,
-                  "block_time": 1675283776,
+                  "median_time_past": 1675281795,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1133,9 +1104,8 @@
                     "pk_script": "0xa914e959adb731b3074c006c3607dd2e3ee1f8cf8d5f87",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000002b145ee1961cb0247014fdb038ebe7b278184830331a4",
                   "block_height": 774625,
-                  "block_time": 1675282912,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1170,9 +1140,8 @@
                     "pk_script": "0x76a914c09fc46ac68f803549e110d22d5d7194fc9ceaa588ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001122b494c71b9525d9c13a683bbedecb3be9056c30433",
                   "block_height": 774626,
-                  "block_time": 1675283660,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1202,9 +1171,8 @@
                     "pk_script": "0x76a9142005bd18c11f2258eb99c94f28ccb03f3fee941588ac",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000560268dbd186dbecdd347e6dad829c10c0fd3cffb2b1a",
                   "block_height": 774627,
-                  "block_time": 1675283776,
+                  "median_time_past": 1675281795,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1234,9 +1202,8 @@
                     "pk_script": "0x76a91458b3198983ebd97f24fc2e589c5f980f6efd592888ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000002b145ee1961cb0247014fdb038ebe7b278184830331a4",
                   "block_height": 774625,
-                  "block_time": 1675282912,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1271,9 +1238,8 @@
                     "pk_script": "0x76a914e91d6753c75502323f41951fa5640bbe0b91218388ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001122b494c71b9525d9c13a683bbedecb3be9056c30433",
                   "block_height": 774626,
-                  "block_time": 1675283660,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1308,9 +1274,8 @@
                     "pk_script": "0x76a914527581f0a036acf06ed9461de35aae2cbe957b4f88ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001e786dfbcdf3a2da3a2e2c834158d065974b565ac7418",
                   "block_height": 772715,
-                  "block_time": 1674161525,
+                  "median_time_past": 1674159906,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1326,9 +1291,8 @@
                     "pk_script": "0x76a91452a581eac03d79502b38eb5db5d83337821c766588ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001122b494c71b9525d9c13a683bbedecb3be9056c30433",
                   "block_height": 774626,
-                  "block_time": 1675283660,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1363,9 +1327,8 @@
                     "pk_script": "0x001449e2334633949ba1b63e7c98f23a71117ce8ab22",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000002b145ee1961cb0247014fdb038ebe7b278184830331a4",
                   "block_height": 774625,
-                  "block_time": 1675282912,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1403,9 +1366,8 @@
                     "pk_script": "0x001449e2334633949ba1b63e7c98f23a71117ce8ab22",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001122b494c71b9525d9c13a683bbedecb3be9056c30433",
                   "block_height": 774626,
-                  "block_time": 1675283660,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1443,9 +1405,8 @@
                     "pk_script": "0x512023442c2d85fdf207a1fc7f01c41c9fc1f3a0ec56d09d9ac2043fbb7a415dcfb8",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000560268dbd186dbecdd347e6dad829c10c0fd3cffb2b1a",
                   "block_height": 774627,
-                  "block_time": 1675283776,
+                  "median_time_past": 1675281795,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1477,9 +1438,8 @@
                     "pk_script": "0x001489e10c0733abd09985583ee76bfc628895151c09",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000004d0f67fcd629024420da7b4ec9428165792030a819ab6",
                   "block_height": 774624,
-                  "block_time": 1675281911,
+                  "median_time_past": 1675279647,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1517,9 +1477,8 @@
                     "pk_script": "0x76a914659dfa838b4eea7c0e9840d91bb71b32d141249188ac",
                     "cached": false
                   },
-                  "block_hash": "000000000000000000000424f684ba35ec492226d784b9f17594fe9dee1b8bf3",
                   "block_height": 774367,
-                  "block_time": 1675103629,
+                  "median_time_past": 1675098787,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1535,9 +1494,8 @@
                     "pk_script": "0x76a914d5f8d21eeeb5e0fd2f0d94ebf56fe512182621e988ac",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000560268dbd186dbecdd347e6dad829c10c0fd3cffb2b1a",
                   "block_height": 774627,
-                  "block_time": 1675283776,
+                  "median_time_past": 1675281795,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1572,9 +1530,8 @@
                     "pk_script": "0x76a914ec15cd459198f10126b71a678349448eeb78950a88ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000006037c4e56862305c3e78319a989a871b4cb18c8dd2696",
                   "block_height": 773824,
-                  "block_time": 1674805284,
+                  "median_time_past": 1674799507,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1609,9 +1566,8 @@
                     "pk_script": "0x76a914871e8c9e00ed9dcfb14262da012515be4367d15f88ac",
                     "cached": false
                   },
-                  "block_hash": "000000000000000000057a294a148f4a06616c1b7526e195bfa48cc216f01f23",
                   "block_height": 772459,
-                  "block_time": 1674005530,
+                  "median_time_past": 1674000273,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1646,9 +1602,8 @@
                     "pk_script": "0x76a914458ccac1769bb98e2954e2f27589cdf48d18f97f88ac",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000528b11592ef08822b79f6573e4410e2025987cd3e6508",
                   "block_height": 774609,
-                  "block_time": 1675275193,
+                  "median_time_past": 1675271528,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1683,9 +1638,8 @@
                     "pk_script": "0x76a914826e05ab1e8a7711f9fbeaf59382211c59cfdf5188ac",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000396948104c0258a9d115f774accca4bc86d0d2fa175ad",
                   "block_height": 774588,
-                  "block_time": 1675263702,
+                  "median_time_past": 1675256242,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1701,9 +1655,8 @@
                     "pk_script": "0x76a9145e7879fc871d3339b56c8349cc1ea1362bd2756d88ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000004b9a5923c4c734226a92f3926d1609f5471aa8e7d4a07",
                   "block_height": 774622,
-                  "block_time": 1675281795,
+                  "median_time_past": 1675279224,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1719,9 +1672,8 @@
                     "pk_script": "0x76a9145e7879fc871d3339b56c8349cc1ea1362bd2756d88ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000006ce96859916f57bffba949d3876e5be18e5a7f7fbcf22",
                   "block_height": 774615,
-                  "block_time": 1675278811,
+                  "median_time_past": 1675275478,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1737,9 +1689,8 @@
                     "pk_script": "0x76a9145e7879fc871d3339b56c8349cc1ea1362bd2756d88ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000005f56b857f38ff8aafec04d89b8cb38a8dd2ac93d3751c",
                   "block_height": 774605,
-                  "block_time": 1675272929,
+                  "median_time_past": 1675269778,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1774,9 +1725,8 @@
                     "pk_script": "0x76a91496cf37ec70c5eb16ce895b451391f55265eb8c4788ac",
                     "cached": false
                   },
-                  "block_hash": "000000000000000000001eb778257f5e98abf0a01bce3b47e0b6b7c61b8c434d",
                   "block_height": 773894,
-                  "block_time": 1674840601,
+                  "median_time_past": 1674838262,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1811,9 +1761,8 @@
                     "pk_script": "0x76a9142c86dcff5d495f96ee967e99ee828b0639b4e55488ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000006a3a6fda6c2d369cf79a1348e98f553db6e36f1f7d5af",
                   "block_height": 759257,
-                  "block_time": 1666118691,
+                  "median_time_past": 1666115361,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1829,9 +1778,8 @@
                     "pk_script": "0x76a914d497b26c231bb313d0d739973144fc5afe1eb42d88ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001122b494c71b9525d9c13a683bbedecb3be9056c30433",
                   "block_height": 774626,
-                  "block_time": 1675283660,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1866,9 +1814,8 @@
                     "pk_script": "0x76a91417a123b4e13dcda32421f28f9bc1ef6c5c77be6688ac",
                     "cached": false
                   },
-                  "block_hash": "000000000000000000037c9e9fe86ee89f13ca8624f61103fc6009cabc072c2f",
                   "block_height": 773913,
-                  "block_time": 1674852638,
+                  "median_time_past": 1674848942,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1884,9 +1831,8 @@
                     "pk_script": "0x76a9148adb1d3d9e6068e3c86711661f46bd0a2783a53f88ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001122b494c71b9525d9c13a683bbedecb3be9056c30433",
                   "block_height": 774626,
-                  "block_time": 1675283660,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1921,9 +1867,8 @@
                     "pk_script": "0xa914df3027306b3a78585bab7b285c02cb27d0a5f00787",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000002b145ee1961cb0247014fdb038ebe7b278184830331a4",
                   "block_height": 774625,
-                  "block_time": 1675282912,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1973,9 +1918,8 @@
                     "pk_script": "0x76a91498538947640fccf3885065033703d3280998eb9f88ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001122b494c71b9525d9c13a683bbedecb3be9056c30433",
                   "block_height": 774626,
-                  "block_time": 1675283660,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -2010,9 +1954,8 @@
                     "pk_script": "0x76a9140311eaa7a86cbc5626b46fe15da9fdd6f171e5f188ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001122b494c71b9525d9c13a683bbedecb3be9056c30433",
                   "block_height": 774626,
-                  "block_time": 1675283660,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -2047,9 +1990,8 @@
                     "pk_script": "0x76a9147d92b05f60d075fd9750340d3016d0e12a8a48a688ac",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000560268dbd186dbecdd347e6dad829c10c0fd3cffb2b1a",
                   "block_height": 774627,
-                  "block_time": 1675283776,
+                  "median_time_past": 1675281795,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -2084,9 +2026,8 @@
                     "pk_script": "0x76a91451ab89363bc4163a10aec0b117555340cc325e1688ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000006ce96859916f57bffba949d3876e5be18e5a7f7fbcf22",
                   "block_height": 774615,
-                  "block_time": 1675278811,
+                  "median_time_past": 1675275478,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -2121,9 +2062,8 @@
                     "pk_script": "0x76a9140b36550860cd6f1e92459da6e57a596c559ad7e888ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000002b145ee1961cb0247014fdb038ebe7b278184830331a4",
                   "block_height": 774625,
-                  "block_time": 1675282912,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -2158,9 +2098,8 @@
                     "pk_script": "0x76a9146e5bef65a3d8aa67fa2ed665e87dee44aa28176488ac",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000560268dbd186dbecdd347e6dad829c10c0fd3cffb2b1a",
                   "block_height": 774627,
-                  "block_time": 1675283776,
+                  "median_time_past": 1675281795,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -2195,9 +2134,8 @@
                     "pk_script": "0x0014cb0f6c46f88249e948c9aec5aae8c07405104f29",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000004d0f67fcd629024420da7b4ec9428165792030a819ab6",
                   "block_height": 774624,
-                  "block_time": 1675281911,
+                  "median_time_past": 1675279647,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2230,9 +2168,8 @@
                     "pk_script": "0x0014f5b195d8e9249ee377f458e1ed4b9cdcdd0b3173",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000560268dbd186dbecdd347e6dad829c10c0fd3cffb2b1a",
                   "block_height": 774627,
-                  "block_time": 1675283776,
+                  "median_time_past": 1675281795,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2265,9 +2202,8 @@
                     "pk_script": "0x0014d8cada01362024c7d893e220edd0ddeb4c5f7021",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000005045e1e7eb1585ef9ae7b639c301252e2fcfd020fa250",
                   "block_height": 774559,
-                  "block_time": 1675242416,
+                  "median_time_past": 1675239213,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2305,9 +2241,8 @@
                     "pk_script": "0x001431922f12f6b21c9471a267ce2a9798acd34117db",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001122b494c71b9525d9c13a683bbedecb3be9056c30433",
                   "block_height": 774626,
-                  "block_time": 1675283660,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2345,9 +2280,8 @@
                     "pk_script": "0x76a914fedfd2d93fb709d05bc2faa1abb7aee4f5df4a4888ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000002b145ee1961cb0247014fdb038ebe7b278184830331a4",
                   "block_height": 774625,
-                  "block_time": 1675282912,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -2377,9 +2311,8 @@
                     "pk_script": "0x002052d9d362763543e62e6ed90dd9c5b8c2f3bb8a2e90573344b3bd3c29f6954971",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001122b494c71b9525d9c13a683bbedecb3be9056c30433",
                   "block_height": 774626,
-                  "block_time": 1675283660,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2419,9 +2352,8 @@
                     "pk_script": "0x0014bc2280aec6cee84f13a05110fe4d5b3dfb9d3967",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000002b145ee1961cb0247014fdb038ebe7b278184830331a4",
                   "block_height": 774625,
-                  "block_time": 1675282912,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2464,9 +2396,8 @@
                     "pk_script": "0x00205c25a4a17948b3a7db8be17bcfdc928668f1c4a44933d3cf835f9c0c403d1780",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000002b145ee1961cb0247014fdb038ebe7b278184830331a4",
                   "block_height": 774625,
-                  "block_time": 1675282912,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2576,9 +2507,8 @@
                     "pk_script": "0x0014bcedf3a6fd2d7c9ff2eaabf201f75b9ab08df4fe",
                     "cached": false
                   },
-                  "block_hash": "000000000000000000063c1edbf9865d3695cff9b8aa35bd34a60e956e021fa5",
                   "block_height": 774585,
-                  "block_time": 1675260573,
+                  "median_time_past": 1675254419,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2616,9 +2546,8 @@
                     "pk_script": "0x001474c02a5857f3a294d7fe3646837d4a4d437583a1",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000006ce96859916f57bffba949d3876e5be18e5a7f7fbcf22",
                   "block_height": 774615,
-                  "block_time": 1675278811,
+                  "median_time_past": 1675275478,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2656,9 +2585,8 @@
                     "pk_script": "0x0014eccc0e737fc109dcda38bba7240f6c193fa1cf55",
                     "cached": false
                   },
-                  "block_hash": "0000000000000000000560268dbd186dbecdd347e6dad829c10c0fd3cffb2b1a",
                   "block_height": 774627,
-                  "block_time": 1675283776,
+                  "median_time_past": 1675281795,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2691,9 +2619,8 @@
                     "pk_script": "0x76a914ff0f87721ad86941b083a521efcd884f74f8342788ac",
                     "cached": false
                   },
-                  "block_hash": "00000000000000000001b3c0a972bfb85165b909bcf760c52034a303a09f2f5b",
                   "block_height": 774579,
-                  "block_time": 1675253894,
+                  "median_time_past": 1675249604,
                   "is_coinbase": false
                 },
                 "witness": []
