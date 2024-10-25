@@ -84,7 +84,7 @@
                     "cached": false
                   },
                   "block_height": 774466,
-                  "median_time_past": 1675175180,
+                  "median_time_past": 1675173938,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -119,7 +119,7 @@
                     "cached": false
                   },
                   "block_height": 774626,
-                  "median_time_past": 1675280829,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -150,7 +150,7 @@
                     "cached": false
                   },
                   "block_height": 774627,
-                  "median_time_past": 1675281795,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -196,7 +196,7 @@
                     "cached": false
                   },
                   "block_height": 774614,
-                  "median_time_past": 1675275193,
+                  "median_time_past": 1675274416,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -235,7 +235,7 @@
                     "cached": false
                   },
                   "block_height": 774614,
-                  "median_time_past": 1675275193,
+                  "median_time_past": 1675274416,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -294,7 +294,7 @@
                     "cached": false
                   },
                   "block_height": 774626,
-                  "median_time_past": 1675280829,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -311,7 +311,7 @@
                     "cached": false
                   },
                   "block_height": 774626,
-                  "median_time_past": 1675280829,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -352,7 +352,7 @@
                     "cached": false
                   },
                   "block_height": 774614,
-                  "median_time_past": 1675275193,
+                  "median_time_past": 1675274416,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -431,7 +431,7 @@
                     "cached": false
                   },
                   "block_height": 774626,
-                  "median_time_past": 1675280829,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -465,7 +465,7 @@
                     "cached": false
                   },
                   "block_height": 774589,
-                  "median_time_past": 1675258400,
+                  "median_time_past": 1675256242,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -501,7 +501,7 @@
                     "cached": false
                   },
                   "block_height": 774626,
-                  "median_time_past": 1675280829,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -535,7 +535,7 @@
                     "cached": false
                   },
                   "block_height": 774416,
-                  "median_time_past": 1675135096,
+                  "median_time_past": 1675134802,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -574,7 +574,7 @@
                     "cached": false
                   },
                   "block_height": 774627,
-                  "median_time_past": 1675281795,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -608,7 +608,7 @@
                     "cached": false
                   },
                   "block_height": 774567,
-                  "median_time_past": 1675244015,
+                  "median_time_past": 1675243207,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -649,7 +649,7 @@
                     "cached": false
                   },
                   "block_height": 774584,
-                  "median_time_past": 1675253894,
+                  "median_time_past": 1675253852,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -683,7 +683,7 @@
                     "cached": false
                   },
                   "block_height": 773463,
-                  "median_time_past": 1674610991,
+                  "median_time_past": 1674610828,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -719,7 +719,7 @@
                     "cached": false
                   },
                   "block_height": 774627,
-                  "median_time_past": 1675281795,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -736,7 +736,7 @@
                     "cached": false
                   },
                   "block_height": 774625,
-                  "median_time_past": 1675280604,
+                  "median_time_past": 1675279647,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -777,7 +777,7 @@
                     "cached": false
                   },
                   "block_height": 774502,
-                  "median_time_past": 1675199325,
+                  "median_time_past": 1675197741,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -816,7 +816,7 @@
                     "cached": false
                   },
                   "block_height": 774627,
-                  "median_time_past": 1675281795,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -850,7 +850,7 @@
                     "cached": false
                   },
                   "block_height": 774582,
-                  "median_time_past": 1675252802,
+                  "median_time_past": 1675251125,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -889,7 +889,7 @@
                     "cached": false
                   },
                   "block_height": 774582,
-                  "median_time_past": 1675252802,
+                  "median_time_past": 1675251125,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -928,7 +928,7 @@
                     "cached": false
                   },
                   "block_height": 774620,
-                  "median_time_past": 1675278811,
+                  "median_time_past": 1675277206,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -962,7 +962,7 @@
                     "cached": false
                   },
                   "block_height": 774565,
-                  "median_time_past": 1675243064,
+                  "median_time_past": 1675242416,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1001,7 +1001,7 @@
                     "cached": false
                   },
                   "block_height": 774620,
-                  "median_time_past": 1675278811,
+                  "median_time_past": 1675277206,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1035,7 +1035,7 @@
                     "cached": false
                   },
                   "block_height": 773945,
-                  "median_time_past": 1674869893,
+                  "median_time_past": 1674868648,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1074,7 +1074,7 @@
                     "cached": false
                   },
                   "block_height": 774627,
-                  "median_time_past": 1675281795,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1105,7 +1105,7 @@
                     "cached": false
                   },
                   "block_height": 774625,
-                  "median_time_past": 1675280604,
+                  "median_time_past": 1675279647,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1141,7 +1141,7 @@
                     "cached": false
                   },
                   "block_height": 774626,
-                  "median_time_past": 1675280829,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1172,7 +1172,7 @@
                     "cached": false
                   },
                   "block_height": 774627,
-                  "median_time_past": 1675281795,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1203,7 +1203,7 @@
                     "cached": false
                   },
                   "block_height": 774625,
-                  "median_time_past": 1675280604,
+                  "median_time_past": 1675279647,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1239,7 +1239,7 @@
                     "cached": false
                   },
                   "block_height": 774626,
-                  "median_time_past": 1675280829,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1275,7 +1275,7 @@
                     "cached": false
                   },
                   "block_height": 772715,
-                  "median_time_past": 1674159906,
+                  "median_time_past": 1674159901,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1292,7 +1292,7 @@
                     "cached": false
                   },
                   "block_height": 774626,
-                  "median_time_past": 1675280829,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1328,7 +1328,7 @@
                     "cached": false
                   },
                   "block_height": 774625,
-                  "median_time_past": 1675280604,
+                  "median_time_past": 1675279647,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1367,7 +1367,7 @@
                     "cached": false
                   },
                   "block_height": 774626,
-                  "median_time_past": 1675280829,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1406,7 +1406,7 @@
                     "cached": false
                   },
                   "block_height": 774627,
-                  "median_time_past": 1675281795,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1439,7 +1439,7 @@
                     "cached": false
                   },
                   "block_height": 774624,
-                  "median_time_past": 1675279647,
+                  "median_time_past": 1675279256,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1478,7 +1478,7 @@
                     "cached": false
                   },
                   "block_height": 774367,
-                  "median_time_past": 1675098787,
+                  "median_time_past": 1675097923,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1495,7 +1495,7 @@
                     "cached": false
                   },
                   "block_height": 774627,
-                  "median_time_past": 1675281795,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1531,7 +1531,7 @@
                     "cached": false
                   },
                   "block_height": 773824,
-                  "median_time_past": 1674799507,
+                  "median_time_past": 1674798598,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1567,7 +1567,7 @@
                     "cached": false
                   },
                   "block_height": 772459,
-                  "median_time_past": 1674000273,
+                  "median_time_past": 1673998781,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1603,7 +1603,7 @@
                     "cached": false
                   },
                   "block_height": 774609,
-                  "median_time_past": 1675271528,
+                  "median_time_past": 1675270850,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1639,7 +1639,7 @@
                     "cached": false
                   },
                   "block_height": 774588,
-                  "median_time_past": 1675256242,
+                  "median_time_past": 1675255206,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1656,7 +1656,7 @@
                     "cached": false
                   },
                   "block_height": 774622,
-                  "median_time_past": 1675279224,
+                  "median_time_past": 1675278979,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1673,7 +1673,7 @@
                     "cached": false
                   },
                   "block_height": 774615,
-                  "median_time_past": 1675275478,
+                  "median_time_past": 1675275193,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1690,7 +1690,7 @@
                     "cached": false
                   },
                   "block_height": 774605,
-                  "median_time_past": 1675269778,
+                  "median_time_past": 1675269136,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1726,7 +1726,7 @@
                     "cached": false
                   },
                   "block_height": 773894,
-                  "median_time_past": 1674838262,
+                  "median_time_past": 1674838203,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1762,7 +1762,7 @@
                     "cached": false
                   },
                   "block_height": 759257,
-                  "median_time_past": 1666115361,
+                  "median_time_past": 1666114946,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1779,7 +1779,7 @@
                     "cached": false
                   },
                   "block_height": 774626,
-                  "median_time_past": 1675280829,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1815,7 +1815,7 @@
                     "cached": false
                   },
                   "block_height": 773913,
-                  "median_time_past": 1674848942,
+                  "median_time_past": 1674848504,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1832,7 +1832,7 @@
                     "cached": false
                   },
                   "block_height": 774626,
-                  "median_time_past": 1675280829,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1868,7 +1868,7 @@
                     "cached": false
                   },
                   "block_height": 774625,
-                  "median_time_past": 1675280604,
+                  "median_time_past": 1675279647,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -1919,7 +1919,7 @@
                     "cached": false
                   },
                   "block_height": 774626,
-                  "median_time_past": 1675280829,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1955,7 +1955,7 @@
                     "cached": false
                   },
                   "block_height": 774626,
-                  "median_time_past": 1675280829,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -1991,7 +1991,7 @@
                     "cached": false
                   },
                   "block_height": 774627,
-                  "median_time_past": 1675281795,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -2027,7 +2027,7 @@
                     "cached": false
                   },
                   "block_height": 774615,
-                  "median_time_past": 1675275478,
+                  "median_time_past": 1675275193,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -2063,7 +2063,7 @@
                     "cached": false
                   },
                   "block_height": 774625,
-                  "median_time_past": 1675280604,
+                  "median_time_past": 1675279647,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -2099,7 +2099,7 @@
                     "cached": false
                   },
                   "block_height": 774627,
-                  "median_time_past": 1675281795,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -2135,7 +2135,7 @@
                     "cached": false
                   },
                   "block_height": 774624,
-                  "median_time_past": 1675279647,
+                  "median_time_past": 1675279256,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2169,7 +2169,7 @@
                     "cached": false
                   },
                   "block_height": 774627,
-                  "median_time_past": 1675281795,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2203,7 +2203,7 @@
                     "cached": false
                   },
                   "block_height": 774559,
-                  "median_time_past": 1675239213,
+                  "median_time_past": 1675238710,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2242,7 +2242,7 @@
                     "cached": false
                   },
                   "block_height": 774626,
-                  "median_time_past": 1675280829,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2281,7 +2281,7 @@
                     "cached": false
                   },
                   "block_height": 774625,
-                  "median_time_past": 1675280604,
+                  "median_time_past": 1675279647,
                   "is_coinbase": false
                 },
                 "witness": []
@@ -2312,7 +2312,7 @@
                     "cached": false
                   },
                   "block_height": 774626,
-                  "median_time_past": 1675280829,
+                  "median_time_past": 1675280604,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2353,7 +2353,7 @@
                     "cached": false
                   },
                   "block_height": 774625,
-                  "median_time_past": 1675280604,
+                  "median_time_past": 1675279647,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2397,7 +2397,7 @@
                     "cached": false
                   },
                   "block_height": 774625,
-                  "median_time_past": 1675280604,
+                  "median_time_past": 1675279647,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2508,7 +2508,7 @@
                     "cached": false
                   },
                   "block_height": 774585,
-                  "median_time_past": 1675254419,
+                  "median_time_past": 1675253894,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2547,7 +2547,7 @@
                     "cached": false
                   },
                   "block_height": 774615,
-                  "median_time_past": 1675275478,
+                  "median_time_past": 1675275193,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2586,7 +2586,7 @@
                     "cached": false
                   },
                   "block_height": 774627,
-                  "median_time_past": 1675281795,
+                  "median_time_past": 1675280829,
                   "is_coinbase": false
                 },
                 "witness": [
@@ -2620,7 +2620,7 @@
                     "cached": false
                   },
                   "block_height": 774579,
-                  "median_time_past": 1675249604,
+                  "median_time_past": 1675249107,
                   "is_coinbase": false
                 },
                 "witness": []
